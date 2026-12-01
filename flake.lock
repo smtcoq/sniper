@@ -15,11 +15,11 @@
         "trakt": "trakt"
       },
       "locked": {
-        "lastModified": 1793291953,
-        "narHash": "sha256-2eeJKWD58IgMi8mAN4ANqOV3NHKeXHxQaA9wqAhlyKk=",
+        "lastModified": 1796167514,
+        "narHash": "sha256-bC4lP8WL0Ui44iKOY879eNu7JLV1cQBSA3tyGNiyWik=",
         "owner": "SMTCoq",
         "repo": "SMTCoq",
-        "rev": "c0bd765e4283eef55a8f495706475305dc83c583",
+        "rev": "4bfc6d6f3e9c4d9fcb47534ad6c41d5f9c31066f",
         "type": "github"
       },
       "original": {
@@ -48,15 +48,15 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1793015021,
-        "narHash": "sha256-b5F1sFDgU/kyvmlntbK77aB9KAQn2z4E07Wz20ZVnPM=",
-        "rev": "718f670e845328e9c2cecdd832835712b2cbd065",
+        "lastModified": 1796121032,
+        "narHash": "sha256-CgIwfQ6j+Xac/dYMiXSuMpGYhOGUgSVWVs+FmYuG4Cg=",
+        "rev": "3fa8acbc070dd90e4fca0ddf94ed5d7a891c889b",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.12707.718f670e8453/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.743.3fa8acbc070d/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
-        "ref": "nixos-26.05",
+        "ref": "nixos-26.11",
         "type": "indirect"
       }
     },
@@ -122,11 +122,11 @@
         "rocq-utils": "rocq-utils"
       },
       "locked": {
-        "lastModified": 1793285185,
-        "narHash": "sha256-BjEn1KlL0XMjcceNuGio3YT1h/Can9eU1aDRGZ1sSCg=",
+        "lastModified": 1796167500,
+        "narHash": "sha256-6eBTiFRbeORfx5ElVogxrw27AUsFQbx41p3h/QA/MOg=",
         "owner": "rocq-trakt",
         "repo": "trakt",
-        "rev": "65a99129401c743baa54821a7a3b975e72b65e37",
+        "rev": "2093b441fcc374003903c375650f509558b973e4",
         "type": "github"
       },
       "original": {
