@@ -15,11 +15,11 @@
         "trakt": "trakt"
       },
       "locked": {
-        "lastModified": 1796167514,
-        "narHash": "sha256-bC4lP8WL0Ui44iKOY879eNu7JLV1cQBSA3tyGNiyWik=",
+        "lastModified": 1796168179,
+        "narHash": "sha256-gzBqLDVlm5KzRJazGoy5uVaZgf+y37OcDtgycv4WpxM=",
         "owner": "SMTCoq",
         "repo": "SMTCoq",
-        "rev": "4bfc6d6f3e9c4d9fcb47534ad6c41d5f9c31066f",
+        "rev": "53608432daeae58cf1b7e8dfb17c14671b3e47b9",
         "type": "github"
       },
       "original": {
